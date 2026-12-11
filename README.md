@@ -35,7 +35,7 @@ The animation above is from the PyMAPDL gallery example on thermal-structural an
 
 **The methods work, in practice:**
 
-- **PyMechanical workflows for customers:** scripting Mechanical end to end, from model setup through solve, results, and reporting, built around a customer's actual model and process. Inside the team thisalso  shows up as internal tooling: a PyMechanical report generator, an FEA sanity checker, and a PyAnsys job toolkit.
+- **PyMechanical workflows for customers:** scripting Mechanical end to end, from model setup through solve, results, and reporting, built around a customer's actual model and process. Inside the team this also shows up as internal tooling: a PyMechanical report generator, an FEA sanity checker, and a PyAnsys job toolkit.
 - **Agentic AI for simulation:** multi-agent harnesses, skills, and review loops for real engineering work, like code review, report generation, and method automation.
 - **Thermo-mechanical simulation for electronics:** package and board reliability, drop test, solder reflow, flexible PCBs. See the publications: NAFEMS World Congress 2021 (drop test), ASME IMECE 2021 (reliability of flexible PCBs, mesh morphing, EFG compression molding).
 - **Composites and material modeling:** my PhD work. Micromechanical composite material models implemented in LS-DYNA, including a nonlinear model with strain-rate and pressure-dependent behavior and a nonlocal damage formulation. ([Dissertation, University of Cincinnati, 2018](https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=ucin1522419945945237)) The explicit-dynamics side of my work, LS-DYNA and drop-test simulation, now runs through [PyDYNA](https://github.com/ansys/pydyna): decks, solver runs, and postprocessing in Python.

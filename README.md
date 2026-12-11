@@ -4,7 +4,7 @@
 
 # Sandeep Medikonda
 
-**Senior Manager, Application Engineering · Synopsys · Lead, PyAnsys & Methods team**
+**Senior Manager, Application Engineering · Synopsys · Lead, Agentic AI, PyAnsys & Methods field organization**
 **PhD, Structural Mechanics · LS-DYNA · PyAnsys · Ansys Mechanical**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeep-medikonda)
@@ -17,9 +17,9 @@
 
 ## Simulation & Methods
 
-I lead the global **PyAnsys & Methods** team: the Python methods, automation, and agentic AI tooling that structural simulation engineers use every day. The work sits on top of the open-source PyAnsys ecosystem, and the methods themselves are the product.
+I lead the **Agentic AI, PyAnsys & Methods** field organization at Synopsys. We work with customers on the simulation and analysis products, including the legacy Ansys product line, to solve real engineering problems with the PyAnsys libraries: structural simulation workflows built in Python and delivered as part of the solutions customers run in their own processes. The libraries are the toolkit. The deliverable is a working method inside a customer's workflow.
 
-**The open-source ecosystem I lead methods work in.** Most of my contributions to these libraries go through my work account, where the day-to-day work happens. From this account I have forked some of them and submitted pull requests. These are Ansys libraries.
+**The libraries we build customer solutions on.** These are Ansys open-source libraries. My team's work is applying them with customers. We contribute back now and then, when a customer engagement calls for it, mostly through my work account. From this account I have forked some of them and submitted pull requests.
 
 | Library | What it does | Stars |
 |---|---|---|
@@ -33,9 +33,9 @@ I lead the global **PyAnsys & Methods** team: the Python methods, automation, an
 
 The animation above is from the PyMAPDL gallery example on thermal-structural analysis of an exhaust manifold, which I contributed to. It maps a CFD temperature field onto an FE mesh and solves for the resulting thermal stress.
 
-**Methods I build and teach around:**
+**The methods work, in practice:**
 
-- **PyMechanical workflows:** scripting Mechanical end to end, from model setup through solve, results, and reporting. Inside the team this shows up as internal tooling: a PyMechanical report generator, an FEA sanity checker, and a PyAnsys job toolkit.
+- **PyMechanical workflows for customers:** scripting Mechanical end to end, from model setup through solve, results, and reporting, built around a customer's actual model and process. Inside the team thisalso  shows up as internal tooling: a PyMechanical report generator, an FEA sanity checker, and a PyAnsys job toolkit.
 - **Agentic AI for simulation:** multi-agent harnesses, skills, and review loops for real engineering work, like code review, report generation, and method automation.
 - **Thermo-mechanical simulation for electronics:** package and board reliability, drop test, solder reflow, flexible PCBs. See the publications: NAFEMS World Congress 2021 (drop test), ASME IMECE 2021 (reliability of flexible PCBs, mesh morphing, EFG compression molding).
 - **Composites and material modeling:** my PhD work. Micromechanical composite material models implemented in LS-DYNA, including a nonlinear model with strain-rate and pressure-dependent behavior and a nonlocal damage formulation. ([Dissertation, University of Cincinnati, 2018](https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=ucin1522419945945237)) The explicit-dynamics side of my work, LS-DYNA and drop-test simulation, now runs through [PyDYNA](https://github.com/ansys/pydyna): decks, solver runs, and postprocessing in Python.

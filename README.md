@@ -29,7 +29,7 @@ I lead the global **PyAnsys & Methods** team: the Python methods, automation, an
 | [PyMechanical MCP](https://github.com/ansys/pymechanical-mcp) | An MCP server that lets AI assistants work with Ansys Mechanical through PyMechanical. | [![GitHub Repo stars](https://img.shields.io/github/stars/ansys/pymechanical-mcp?style=social)](https://github.com/ansys/pymechanical-mcp) |
 | [PyDYNA](https://github.com/ansys/pydyna) | The Pythonic interface to LS-DYNA. It builds input decks, submits them to the solver, and postprocesses results from Python. | [![GitHub Repo stars](https://img.shields.io/github/stars/ansys/pydyna?style=social)](https://github.com/ansys/pydyna) |
 
-[![PyMechanical](https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pymechanical.png)](https://github.com/ansys/pymechanical) [![PyMAPDL](https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pymapdl.png)](https://github.com/ansys/pymapdl) [![PyDYNA](https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pydyna.png)](https://github.com/ansys/pydyna)
+<a href="https://github.com/ansys/pymechanical"><img src="https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pymechanical.png" width="260" alt="PyMechanical"></a> <a href="https://github.com/ansys/pymapdl"><img src="https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pymapdl.png" width="260" alt="PyMAPDL"></a> <a href="https://github.com/ansys/pydyna"><img src="https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pydyna.png" width="260" alt="PyDYNA"></a>
 
 **Methods I build and teach around:**
 
@@ -50,10 +50,15 @@ These are my own projects, separate from my simulation work. I build them becaus
 
 **[QuickCast](https://github.com/smedikon/QuickCast):** free, open-source, 100% local screen and camera recorder for macOS and Windows. Electron, FFmpeg, MIT licensed. No accounts, no cloud, no telemetry. Currently v1.2.2.
 
+<a href="https://github.com/smedikon/QuickCast"><img src="https://raw.githubusercontent.com/smedikon/QuickCast/main/docs/screenshots/mac/main-window-recording.png" width="260" alt="QuickCast recording window"></a>
+
+**[TabTidy](https://github.com/smedikon/TabTidy):** a tab organizer for the browser.
+
+<a href="https://github.com/smedikon/TabTidy"><img src="https://raw.githubusercontent.com/smedikon/TabTidy/main/docs/images/popup-light.png" width="260" alt="TabTidy popup"></a>
+
 **Building next**
 
 - **TopCard:** a best-card router that picks the highest-reward card for each purchase, starting as a Chrome extension.
-- **TabTidy:** a tab organizer for the browser.
 
 ---
 

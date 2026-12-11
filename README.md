@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2E7CF6&center=true&vCenter=true&width=600&lines=Simulation+methods.+Agentic+AI.+Open+source.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2E7CF6&center=true&vCenter=true&width=600&lines=Simulation+methods;Agentic+AI;Open+source)](https://git.io/typing-svg)
 
 # Sandeep Medikonda
 
@@ -21,13 +21,15 @@ I lead the global **PyAnsys & Methods** team: the Python methods, automation, an
 
 **The open-source ecosystem I lead methods work in.** Most of my contributions to these libraries go through my work account, where the day-to-day work happens. From this account I have forked some of them and submitted pull requests. These are Ansys libraries.
 
-| Library | What it does |
-|---|---|
-| [PyMechanical](https://github.com/ansys/pymechanical) | The Pythonic interface to Ansys Mechanical. It drives structural simulations from Python instead of clicks. |
-| [PyAnsys metapackage](https://github.com/ansys/pyansys) | The bundle of PyAnsys libraries, kept compatible with each other and with the Ansys release. |
-| **PyMAPDL** | A Python client library for Ansys MAPDL (Mechanical APDL). |
-| [PyMechanical MCP](https://github.com/ansys/pymechanical-mcp) | An MCP server that lets AI assistants work with Ansys Mechanical through PyMechanical. |
-| [PyDYNA](https://github.com/ansys/pydyna) | The Pythonic interface to LS-DYNA. It builds input decks, submits them to the solver, and postprocesses results from Python. |
+| Library | What it does | Stars |
+|---|---|---|
+| [PyMechanical](https://github.com/ansys/pymechanical) | The Pythonic interface to Ansys Mechanical. It drives structural simulations from Python instead of clicks. | [![GitHub Repo stars](https://img.shields.io/github/stars/ansys/pymechanical?style=social)](https://github.com/ansys/pymechanical) |
+| [PyAnsys metapackage](https://github.com/ansys/pyansys) | The bundle of PyAnsys libraries, kept compatible with each other and with the Ansys release. | [![GitHub Repo stars](https://img.shields.io/github/stars/ansys/pyansys?style=social)](https://github.com/ansys/pyansys) |
+| [PyMAPDL](https://github.com/ansys/pymapdl) | A Python client library for Ansys MAPDL (Mechanical APDL). | [![GitHub Repo stars](https://img.shields.io/github/stars/ansys/pymapdl?style=social)](https://github.com/ansys/pymapdl) |
+| [PyMechanical MCP](https://github.com/ansys/pymechanical-mcp) | An MCP server that lets AI assistants work with Ansys Mechanical through PyMechanical. | [![GitHub Repo stars](https://img.shields.io/github/stars/ansys/pymechanical-mcp?style=social)](https://github.com/ansys/pymechanical-mcp) |
+| [PyDYNA](https://github.com/ansys/pydyna) | The Pythonic interface to LS-DYNA. It builds input decks, submits them to the solver, and postprocesses results from Python. | [![GitHub Repo stars](https://img.shields.io/github/stars/ansys/pydyna?style=social)](https://github.com/ansys/pydyna) |
+
+[![PyMechanical](https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pymechanical.png)](https://github.com/ansys/pymechanical) [![PyMAPDL](https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pymapdl.png)](https://github.com/ansys/pymapdl) [![PyDYNA](https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pydyna.png)](https://github.com/ansys/pydyna)
 
 **Methods I build and teach around:**
 
@@ -44,9 +46,9 @@ I spent years as a consulting engineer and technical account manager for Apple, 
 
 These are my own projects, separate from my simulation work. I build them because I use them.
 
-[![QuickCast](https://github-readme-stats.vercel.app/api/pin/?username=smedikon&repo=QuickCast&theme=default)](https://github.com/smedikon/QuickCast)
+[![GitHub Repo stars](https://img.shields.io/github/stars/smedikon/QuickCast?style=social)](https://github.com/smedikon/QuickCast)
 
-**QuickCast:** free, open-source, 100% local screen and camera recorder for macOS and Windows. Electron, FFmpeg, MIT licensed. No accounts, no cloud, no telemetry. Currently v1.2.2.
+**[QuickCast](https://github.com/smedikon/QuickCast):** free, open-source, 100% local screen and camera recorder for macOS and Windows. Electron, FFmpeg, MIT licensed. No accounts, no cloud, no telemetry. Currently v1.2.2.
 
 **Building next**
 
@@ -60,12 +62,6 @@ These are my own projects, separate from my simulation work. I build them becaus
 [![My Skills](https://skillicons.dev/icons?i=python,ts,js,electron,git,github,vscode,linux,windows&theme=light)](https://skillicons.dev)
 
 Python · PyAnsys · PyMechanical · Ansys Mechanical · LS-DYNA · Electron · TypeScript · Git · GitHub Copilot · Claude Code · Google Antigravity
-
----
-
-## GitHub
-
-![Sandeep's contribution graph](https://ghchart.rshah.org/smedikon)
 
 ---
 

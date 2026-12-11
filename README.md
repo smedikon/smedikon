@@ -39,6 +39,7 @@ The animation above is from the PyMAPDL gallery example on thermal-structural an
 - **Agentic AI for simulation:** multi-agent harnesses, skills, and review loops for real engineering work, like code review, report generation, and method automation.
 - **Thermo-mechanical simulation for electronics:** package and board reliability, drop test, solder reflow, flexible PCBs. See the publications: NAFEMS World Congress 2021 (drop test), ASME IMECE 2021 (reliability of flexible PCBs, mesh morphing, EFG compression molding).
 - **Composites and material modeling:** my PhD work. Micromechanical composite material models implemented in LS-DYNA, including a nonlinear model with strain-rate and pressure-dependent behavior and a nonlocal damage formulation. ([Dissertation, University of Cincinnati, 2018](https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=ucin1522419945945237)) That work ran in LS-DYNA directly. [PyDYNA](https://github.com/ansys/pydyna), the Python interface to the same solver, came years later. It belongs to the toolkit my team works with today, not to the PhD.
+
 I spent years as a consulting engineer and technical account manager for Apple, helping their engineers solve engineering problems and build automation workflows with PyAnsys. That field work is what drives the methods: a method is only finished when an engineer can use it.
 
 ---

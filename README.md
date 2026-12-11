@@ -54,7 +54,9 @@ These are my own projects, separate from my simulation work. I build them becaus
 
 **[TabTidy](https://github.com/smedikon/TabTidy):** a tab organizer for the browser.
 
-<a href="https://github.com/smedikon/QuickCast"><img src="https://raw.githubusercontent.com/smedikon/QuickCast/main/docs/screenshots/mac/main-window-recording.png" width="49%" alt="QuickCast recording window"></a> <a href="https://github.com/smedikon/TabTidy"><img src="https://raw.githubusercontent.com/smedikon/smedikon/main/images/tabtidy-popup.png" width="49%" alt="TabTidy popup"></a>
+<p align="center">
+  <a href="https://github.com/smedikon/QuickCast"><img src="https://raw.githubusercontent.com/smedikon/QuickCast/main/docs/screenshots/mac/main-window-recording.png" width="68%" alt="QuickCast recording window"></a> <a href="https://github.com/smedikon/TabTidy"><img src="https://raw.githubusercontent.com/smedikon/smedikon/main/images/tabtidy-popup.png" width="26%" alt="TabTidy popup"></a>
+</p>
 
 ---
 

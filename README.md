@@ -50,15 +50,9 @@ These are my own projects, separate from my simulation work. I build them becaus
 
 **[QuickCast](https://github.com/smedikon/QuickCast):** free, open-source, 100% local screen and camera recorder for macOS and Windows. Electron, FFmpeg, MIT licensed. No accounts, no cloud, no telemetry. Currently v1.2.2.
 
-<a href="https://github.com/smedikon/QuickCast"><img src="https://raw.githubusercontent.com/smedikon/QuickCast/main/docs/screenshots/mac/main-window-recording.png" width="260" alt="QuickCast recording window"></a>
-
 **[TabTidy](https://github.com/smedikon/TabTidy):** a tab organizer for the browser.
 
-<a href="https://github.com/smedikon/TabTidy"><img src="https://raw.githubusercontent.com/smedikon/TabTidy/main/docs/images/popup-light.png" width="260" alt="TabTidy popup"></a>
-
-**Building next**
-
-- **TopCard:** a best-card router that picks the highest-reward card for each purchase, starting as a Chrome extension.
+<a href="https://github.com/smedikon/QuickCast"><img src="https://raw.githubusercontent.com/smedikon/QuickCast/main/docs/screenshots/mac/main-window-recording.png" height="320" alt="QuickCast recording window"></a> <a href="https://github.com/smedikon/TabTidy"><img src="https://raw.githubusercontent.com/smedikon/TabTidy/main/docs/images/options-light.png" height="320" alt="TabTidy options"></a>
 
 ---
 

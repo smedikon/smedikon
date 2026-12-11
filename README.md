@@ -1,0 +1,76 @@
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=2E7CF6&center=true&vCenter=true&width=600&lines=Simulation+methods.+Agentic+AI.+Open+source.)](https://git.io/typing-svg)
+
+# Sandeep Medikonda
+
+**Senior Manager, Application Engineering · Synopsys · Lead, PyAnsys & Methods team**
+**PhD, Structural Mechanics · LS-DYNA · PyAnsys · Ansys Mechanical**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandeep-medikonda)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--0159--1298-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-0159-1298)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Sandeep-Medikonda)
+
+</div>
+
+---
+
+## Simulation & Methods
+
+I lead the global **PyAnsys & Methods** team: the Python methods, automation, and agentic AI tooling that structural simulation engineers use every day. The work sits on top of the open-source PyAnsys ecosystem, and the methods themselves are the product.
+
+**The open-source ecosystem I lead methods work in.** Most of my contributions to these libraries go through my work account, where the day-to-day work happens. From this account I have forked some of them and submitted pull requests. These are Ansys libraries.
+
+| Library | What it does |
+|---|---|
+| [PyMechanical](https://github.com/ansys/pymechanical) | The Pythonic interface to Ansys Mechanical. It drives structural simulations from Python instead of clicks. |
+| [PyAnsys metapackage](https://github.com/ansys/pyansys) | The bundle of PyAnsys libraries, kept compatible with each other and with the Ansys release. |
+| **PyMAPDL** | A Python client library for Ansys MAPDL (Mechanical APDL). |
+| [PyMechanical MCP](https://github.com/ansys/pymechanical-mcp) | An MCP server that lets AI assistants work with Ansys Mechanical through PyMechanical. |
+| [PyDYNA](https://github.com/ansys/pydyna) | The Pythonic interface to LS-DYNA. It builds input decks, submits them to the solver, and postprocesses results from Python. |
+
+**Methods I build and teach around:**
+
+- **PyMechanical workflows:** scripting Mechanical end to end, from model setup through solve, results, and reporting. Inside the team this shows up as internal tooling: a PyMechanical report generator, an FEA sanity checker, and a PyAnsys job toolkit.
+- **Agentic AI for simulation:** multi-agent harnesses, skills, and review loops for real engineering work, like code review, report generation, and method automation.
+- **Thermo-mechanical simulation for electronics:** package and board reliability, drop test, solder reflow, flexible PCBs. See the publications: NAFEMS World Congress 2021 (drop test), ASME IMECE 2021 (reliability of flexible PCBs, mesh morphing, EFG compression molding).
+- **Composites and material modeling:** my PhD work. Micromechanical composite material models implemented in LS-DYNA, including a nonlinear model with strain-rate and pressure-dependent behavior and a nonlocal damage formulation. ([Dissertation, University of Cincinnati, 2018](https://etd.ohiolink.edu/acprod/odb_etd/etd/r/1501/10?clear=10&p10_accession_num=ucin1522419945945237)) The explicit-dynamics side of my work, LS-DYNA and drop-test simulation, now runs through [PyDYNA](https://github.com/ansys/pydyna): decks, solver runs, and postprocessing in Python.
+
+I spent years as a consulting engineer and technical account manager for Apple, turning customer problems into product features. That field work is what drives the methods: a method is only finished when an engineer can use it.
+
+---
+
+## Personal projects, outside CAE
+
+These are my own projects, separate from my simulation work. I build them because I use them.
+
+[![QuickCast](https://github-readme-stats.vercel.app/api/pin/?username=smedikon&repo=QuickCast&theme=default)](https://github.com/smedikon/QuickCast)
+
+**QuickCast:** free, open-source, 100% local screen and camera recorder for macOS and Windows. Electron, FFmpeg, MIT licensed. No accounts, no cloud, no telemetry. Currently v1.2.2.
+
+**Building next**
+
+- **TopCard:** a best-card router that picks the highest-reward card for each purchase, starting as a Chrome extension.
+- **TabTidy:** a tab organizer for the browser.
+
+---
+
+## Tools
+
+[![My Skills](https://skillicons.dev/icons?i=python,ts,js,electron,git,github,vscode,linux,windows&theme=light)](https://skillicons.dev)
+
+Python · PyAnsys · PyMechanical · Ansys Mechanical · LS-DYNA · Electron · TypeScript · Git · GitHub Copilot · Claude Code · Google Antigravity
+
+---
+
+## GitHub
+
+![Sandeep's contribution graph](https://ghchart.rshah.org/smedikon)
+
+---
+
+<div align="center">
+
+[LinkedIn](https://www.linkedin.com/in/sandeep-medikonda) · [ORCID](https://orcid.org/0000-0003-0159-1298) · [ResearchGate](https://www.researchgate.net/profile/Sandeep-Medikonda)
+
+</div>

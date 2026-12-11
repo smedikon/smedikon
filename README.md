@@ -29,7 +29,9 @@ I lead the global **PyAnsys & Methods** team: the Python methods, automation, an
 | [PyMechanical MCP](https://github.com/ansys/pymechanical-mcp) | An MCP server that lets AI assistants work with Ansys Mechanical through PyMechanical. | [![GitHub Repo stars](https://img.shields.io/github/stars/ansys/pymechanical-mcp?style=social)](https://github.com/ansys/pymechanical-mcp) |
 | [PyDYNA](https://github.com/ansys/pydyna) | The Pythonic interface to LS-DYNA. It builds input decks, submits them to the solver, and postprocesses results from Python. | [![GitHub Repo stars](https://img.shields.io/github/stars/ansys/pydyna?style=social)](https://github.com/ansys/pydyna) |
 
-<a href="https://github.com/ansys/pymechanical"><img src="https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pymechanical.png" width="260" alt="PyMechanical"></a> <a href="https://github.com/ansys/pymapdl"><img src="https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pymapdl.png" width="260" alt="PyMAPDL"></a> <a href="https://github.com/ansys/pydyna"><img src="https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pydyna.png" width="260" alt="PyDYNA"></a>
+<a href="https://mapdl.docs.pyansys.com/version/stable/examples/gallery_examples/00-mapdl-examples/exhaust_manifold_thermal_stress.html"><img src="https://mapdl.docs.pyansys.com/version/stable/_images/manifold.gif" width="260" alt="Exhaust manifold CFD temperature animation"></a> <a href="https://github.com/ansys/pymapdl"><img src="https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pymapdl.png" width="260" alt="PyMAPDL"></a> <a href="https://github.com/ansys/pydyna"><img src="https://raw.githubusercontent.com/ansys/pyansys/main/doc/source/_static/thumbnails/pydyna.png" width="260" alt="PyDYNA"></a>
+
+The animation above is from the PyMAPDL gallery example on thermal-structural analysis of an exhaust manifold, which I contributed to. It maps a CFD temperature field onto an FE mesh and solves for the resulting thermal stress.
 
 **Methods I build and teach around:**
 
@@ -52,7 +54,7 @@ These are my own projects, separate from my simulation work. I build them becaus
 
 **[TabTidy](https://github.com/smedikon/TabTidy):** a tab organizer for the browser.
 
-<a href="https://github.com/smedikon/QuickCast"><img src="https://raw.githubusercontent.com/smedikon/QuickCast/main/docs/screenshots/mac/main-window-recording.png" height="320" alt="QuickCast recording window"></a> <a href="https://github.com/smedikon/TabTidy"><img src="https://raw.githubusercontent.com/smedikon/TabTidy/main/docs/images/options-light.png" height="320" alt="TabTidy options"></a>
+<a href="https://github.com/smedikon/QuickCast"><img src="https://raw.githubusercontent.com/smedikon/QuickCast/main/docs/screenshots/mac/main-window-recording.png" height="320" alt="QuickCast recording window"></a> <a href="https://github.com/smedikon/TabTidy"><img src="https://raw.githubusercontent.com/smedikon/smedikon/main/images/tabtidy-popup.png" height="320" alt="TabTidy popup"></a>
 
 ---
 
